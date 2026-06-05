@@ -4,9 +4,9 @@
 
 \*\*Project title:\*\* Volution  
 
-\*\*Author / concept originator:\*\* Floid Srl / \[Your Name]  
+\*\*Author / concept originator:\*\* Floid Srl / \[Massimo Dall'Aglio]  
 
-\*\*Public disclosure date:\*\* \[INSERT DATE]  
+\*\*Public disclosure date:\*\* \[2026-03-24]  
 
 \*\*Repository:\*\* https://github.com/FloidSrl/volution
 
